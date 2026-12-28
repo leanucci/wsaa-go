@@ -27,3 +27,20 @@ func TestParseEnvironmentUnknown(t *testing.T) {
 		t.Errorf("ParseEnvironment(%q) error = nil, want non-nil", "other")
 	}
 }
+
+func TestParseEnvironmentInvalid(t *testing.T) {
+	tests := []struct {
+		name  string
+		input string
+	}{
+		{name: "empty", input: ""},
+		{name: "upper case", input: "TESTING"},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			if _, err := ParseEnvironment(tt.input); err == nil {
+				t.Errorf("ParseEnvironment(%q) error = nil, want non-nil", tt.input)
+			}
+		})
+	}
+}

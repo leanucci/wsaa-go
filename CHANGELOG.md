@@ -12,6 +12,7 @@ The project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - (none) Add the `Environment` type with the testing and production WSAA endpoint URLs.
 - (none) Add the `CredentialsError`, `SoapFaultError`, and `ResponseError` error types.
 - (none) Add the `ParseEnvironment` function. It returns the Environment for the name "testing" or "production".
+- (none) Add `ParseEnvironment` test cases for an empty name and for a name in upper case.
 
 ### Removed
 

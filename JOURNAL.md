@@ -26,3 +26,9 @@ The merge workflow adds each entry before it merges the pull request.
 **Requirement:** Add a function that reads an Environment from its name. Use only new files.
 
 **Decisions:** The match is exact and case-sensitive, because the spec names only "testing" and "production". For other input, the function returns the zero Environment and an error, as Go convention tells. The error is a plain `fmt.Errorf` error, because the spec does not ask for a new error type. The CHANGELOG entry starts with `(none)`, because the issue Release field is `none`.
+
+## 2026-12-28 — issue #17: [stage 3 test] Add more ParseEnvironment test cases
+
+**Requirement:** Add test cases for `ParseEnvironment` in `parse_test.go`. Cover empty input and input in upper case. Keep the cases that already exist.
+
+**Decisions:** A new table-driven test holds the two new cases. The existing tests do not change. The issue tells that the work edits only `parse_test.go`, but the build process also requires the CHANGELOG and JOURNAL entries. The CHANGELOG entry starts with `(none)`, because the issue Release field is `none`.
