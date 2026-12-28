@@ -20,3 +20,9 @@ The merge workflow adds each entry before it merges the pull request.
 **Requirement:** Expand the README to the depth of the wsaa-node and wsaa-ruby READMEs. Add install, usage, endpoints, errors, and development sections. Document only what the code does today.
 
 **Decisions:** The intro keeps the client description, because an earlier test requires its words. The intro now calls it the goal of the client. A new Status section tells that the login, TRA generation, signing, and SOAP client do not exist yet. An `ExampleEnvironment` test runs the Usage code. Go tests parse the README and check each acceptance criterion. The CHANGELOG entry starts with `(none)`, because the spec Release field is `none`.
+
+## 2026-12-28 — issue #16: [stage 3 test] Add IsProduction to Environment
+
+**Requirement:** Add an `IsProduction` predicate on `Environment`. Put the method and its tests in new files only.
+
+**Decisions:** `IsProduction` returns false for an unknown Environment value, because the issue requires true only for Production. The CHANGELOG entry starts with `(none)`, because the issue Release field is `none`.
