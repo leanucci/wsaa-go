@@ -20,3 +20,9 @@ The merge workflow adds each entry before it merges the pull request.
 **Requirement:** Expand the README to the depth of the wsaa-node and wsaa-ruby READMEs. Add install, usage, endpoints, errors, and development sections. Document only what the code does today.
 
 **Decisions:** The intro keeps the client description, because an earlier test requires its words. The intro now calls it the goal of the client. A new Status section tells that the login, TRA generation, signing, and SOAP client do not exist yet. An `ExampleEnvironment` test runs the Usage code. Go tests parse the README and check each acceptance criterion. The CHANGELOG entry starts with `(none)`, because the spec Release field is `none`.
+
+## 2026-12-28 — issue #15: [stage 3 test] Add ParseEnvironment
+
+**Requirement:** Add a function that reads an Environment from its name. Use only new files.
+
+**Decisions:** The match is exact and case-sensitive, because the spec names only "testing" and "production". For other input, the function returns the zero Environment and an error, as Go convention tells. The error is a plain `fmt.Errorf` error, because the spec does not ask for a new error type. The CHANGELOG entry starts with `(none)`, because the issue Release field is `none`.
